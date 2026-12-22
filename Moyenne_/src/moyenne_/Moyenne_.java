@@ -18,13 +18,19 @@ public class Moyenne_ {
     public static void main(String[] args) {
         
         Scanner sc = new Scanner(System.in);
-        System.out.println("Note1 : ");
-        double note1 = sc.nextDouble();
         
-        System.out.println("Note2 : ");
-        double note2 = sc.nextDouble();
-        
-        double moyenne = (note1 + note2) / 2 ;
+        System.out.print("combien de notes voulez-vous saisir ?");
+        int nbNotes = sc.nextInt();
+
+        double somme = 0 ;
+
+        for (int i = 1 ; i<=nbNotes;i++){
+            System.out.print("Note" + i + " : ");
+            double note = sc.nextDouble();
+            somme += note ;
+        }
+        if (nbNotes > 0 ){
+        double moyenne = somme / nbNotes ;
         System.out.println("Moyenne : " + moyenne);
         
         if(moyenne >= 10) {
@@ -36,4 +42,5 @@ public class Moyenne_ {
         sc.close();
     }
     
+}
 }
