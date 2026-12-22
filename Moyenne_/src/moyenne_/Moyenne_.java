@@ -27,6 +27,12 @@ public class Moyenne_ {
         double moyenne = (note1 + note2) / 2 ;
         System.out.println("Moyenne : " + moyenne);
         
+        if(moyenne >= 10) {
+            System.out.println("Résultat : validé");
+        }else {
+            System.out.println("Résultat : a revoir");
+        }
+        
         sc.close();
     }
     
